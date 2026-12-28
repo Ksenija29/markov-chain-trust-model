@@ -142,18 +142,38 @@ The builder uses `make_transition_matrix_fast_memory()`, which stores probabilit
 
 ## Statistical quantities
 
-For macrostate $C$, total trust is $T(C)=\sum_{r=0}^{k-1}r c_r$. The mean and standard deviation describe how **total trust** varies across macrostates under the stationary distribution. Neither quantity is divided by $n$.
+For a macrostate $C$, let $c_r$ be the number of neighbours
+at trust level $r$. The total trust is defined as
 
 $$
-\langle T\rangle = \sum_C \pi(C)T(C), \qquad
-\sigma_T = \sqrt{\sum_C \pi(C)\bigl(T(C)-\langle T\rangle\bigr)^2}.
+T(C)=\sum_{r=0}^{k-1} r c_r.
 $$
 
-Stationary state entropy uses natural logarithms and is measured in nats.
+The stationary mean of total trust is
 
 $$
-H=-\sum_{C\in\operatorname{supp}(\pi)}\pi(C)\ln\pi(C).
+\langle T\rangle=\sum_C \pi(C)T(C).
 $$
 
-Normalised entropy is $H/\ln M$ for $M>1$ and zero for $M=1$. Here $M$ is the full length of the recurrent-state probability vector, including any entries stored as zero.
+The standard deviation of total trust is
+
+$$
+\sigma_T=\sqrt{\sum_C \pi(C)(T(C)-\langle T\rangle)^2}.
+$$
+
+The stationary state entropy is calculated using the natural
+logarithm and is expressed in nats.
+
+$$
+H=-\sum_{C:\,\pi(C)>0}\pi(C)\ln\pi(C).
+$$
+
+The normalised stationary state entropy is defined as
+
+$$
+H_{\mathrm{norm}}=\frac{H}{\ln M},
+$$
+
+where $M$ is the number of recurrent macrostates.
+For $M=1$, the normalised entropy is defined as zero.
 
