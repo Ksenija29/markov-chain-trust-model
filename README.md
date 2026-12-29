@@ -217,7 +217,18 @@ Normalised entropy is $H/\ln M$ for $M>1$ and zero for $M=1$. Here $M$ is the fu
 
 ### Stationary state entropy and total trust
 
-[![Unnormalised entropy decreases, mean total trust approaches 12 and its standard deviation decreases as the neighbourhood grows](FIGURES/panel_k4_a3_p2.png)](FIGURES/panel_k4_a3_p2.pdf)
+[![Stationary statistics](FIGURES/panel_k4_a3_p2.png)](FIGURES/panel_k4_a3_p2.pdf)
+
+**Figure 4. Stationary statistics for $k=4$, $a=3$, $b=1$
+and $p=2$.**
+
+As $n$ increases from $10$ to $10^7$, unnormalised stationary
+state entropy decreases from approximately 2.08 to 0.000023
+nats (left).
+
+Mean total trust increases from 10.0246 towards 12, while its
+standard deviation decreases from 1.4175 to 0.0019 (right).
+Both panels use logarithmic axes.
 
 ### Mean total trust and its standard deviation
 
