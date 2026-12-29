@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Generated Markov chain results
+/data/markov_chain_results/
