@@ -219,6 +219,17 @@ Normalised entropy is $H/\ln M$ for $M>1$ and zero for $M=1$. Here $M$ is the fu
 
 [![Unnormalised entropy decreases, mean total trust approaches 12 and its standard deviation decreases as the neighbourhood grows](FIGURES/panel_k4_a3_p2.png)](FIGURES/panel_k4_a3_p2.pdf)
 
-**Figure 4. Stationary statistics for $k=4$, $a=3$, $b=1$ and $p=2$.** As $n$ increases from $10$ to $10^7$, unnormalised entropy falls from about 2.08 to 0.000023 nats (left). Mean total trust increases from 10.0246 towards 12, while its standard deviation falls from 1.4175 to 0.0019 (right). Both panels use logarithmic axes.
+### Mean total trust and its standard deviation
 
-The [FIGURES directory](FIGURES/) also contains [total trust statistics for 11 trust levels](FIGURES/trust_panel_k11.pdf) and heatmaps of macrostate counts, trust statistics and normalised entropy. The figures cover a wider range of parameters than the 18 examples included in the repository. The full collection of transition matrices is omitted because of
+[![Mean total trust and its standard deviation](FIGURES/trust_panel_k11.png)](FIGURES/trust_panel_k11.pdf)
+
+**Figure 5. Mean total trust and its standard deviation for $k=11$.**
+
+The left panel shows the dependence of mean total trust and its
+standard deviation on neighbourhood size for $a=5$ and $p=1$.
+As $n$ increases from $10$ to $10^7$, mean total trust approaches
+15, while its standard deviation decreases towards zero.
+
+The right panel compares mean total trust for $a=1,5,10$ and
+$p=1,2$. Shaded regions represent one standard deviation above
+and below the mean.
