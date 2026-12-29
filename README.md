@@ -112,6 +112,24 @@ The example selection covers 18 parameter combinations with $n=10$ and $b=1$. Ea
 
 The repository includes transient-state files for $k=4$ and $k=7$. For $k=10$, only the recurrent macrostates, transition matrices and stationary vectors are included.
 
+### Data availability
+
+The complete numerical dataset is not included in this repository
+due to its large storage requirements. The number of recurrent
+macrostates can increase substantially with the model parameters,
+resulting in large transition probability matrices, even when
+stored in sparse format.
+
+The repository therefore contains a selection of numerical results
+for 18 parameter combinations, including transition matrices,
+stationary probability vectors, recurrent macrostates and, where
+available, transient macrostates.
+
+The figures presented in this repository cover a broader range
+of parameter combinations than the included numerical examples.
+Additional datasets can be generated using the provided Python
+scripts.
+
 ### File formats
 
 The five numbers in each filename follow the order `n_k_a_b_p`. For example, `10_4_2_1_2` means $n=10$, $k=4$, $a=2$, $b=1$ and $p=2$.
