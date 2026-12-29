@@ -1,36 +1,10 @@
- Markov Chain Trust Model
+# Markov Chain Trust Model
 
 This repository contains Python code and numerical examples for a discrete-time Markov chain model of trust reinforcement and decay.
 
 The code enumerates recurrent macrostates, constructs a sparse transition probability matrix and computes the stationary probability vector using the power method. A separate script identifies transient macrostates reachable when all neighbours start with zero trust.
 
 The analysis functions calculate the mean and standard deviation of total trust, the normalised and unnormalised stationary state entropy, and the number of recurrent macrostates.
-
-## Repository structure
-
-```text
-.
-├── data/
-│   ├── examples/                 # Selected numerical results
-│   └── markov_chain_results/     # Created when the scripts run
-├── ABMCM.py
-├── build_markov_chains.py
-├── generate_transient_states.py
-├── trust_statistics.py
-├── .gitignore
-└── README.md
-```
-
-## Contents
-
-| Path | Description |
-|---|---|
-| `ABMCM.py` | Implements the trust update rules and several methods for constructing the transition matrix, including enumeration of ordered draws, selection counts and interactions grouped by trust level. |
-| `build_markov_chains.py` | Builds the recurrent chain, computes its stationary distribution and saves the matrix, probability vector and corresponding macrostates. |
-| `generate_transient_states.py` | Starts from zero trust and uses the saved recurrent macrostates to identify and save reachable transient macrostates. |
-| `trust_statistics.py` | Computes trust statistics and stationary state entropy, and counts distinct rows in a recurrent-state file. |
-| `data/examples/` | Contains selected results that can be analysed without rebuilding the chains. |
-| `data/markov_chain_results/` | Default output directory for newly generated results. |
 
 ## Model
 
@@ -51,12 +25,79 @@ The two enumeration procedures use different starting states.
 - **Recurrent macrostates** are reached from $C_{\mathrm{ref}}=(n-1,0,\ldots,0,1)$, where one neighbour has maximum trust and the others have zero trust.
 - **Reachable transient macrostates** are reached from $C_0=(n,0,\ldots,0)$ and lie outside the recurrent class. Once a path enters the recurrent class, the search stops following that path.
 
+## Illustration of trust dynamics
+
+[![Trust levels of 18 neighbours over nine time steps and counts of positive ties by trust level](FIGURES/trust-distinct.png)](FIGURES/trust-distinct.pdf)
+
+**Figure 1. Distinct and repeated contacts.** Each column shows one time step. White dots mark the two selected neighbours, and the colours show their trust levels. The bars below count neighbours with positive trust, grouped by level.
+
+In panel (a), each contact is with a different neighbour. From $t=3$ onwards, six neighbours have positive trust, two at each of levels 1, 2 and 3. In panel (b), neighbour 5 is selected again at $t=4$. Its trust rises from 3 to the maximum of 5. At that step, five neighbours have positive trust, compared with six in panel (a).
+
+## State network graphs
+
+Each vertex represents a macrostate. The number inside the vertex identifies that macrostate within the graph. Arrows show possible transitions in one time step, with thicker arrows indicating higher probabilities. A loop means that the macrostate can remain unchanged.
+
+**Red** vertices are transient and **light blue** vertices are recurrent. Each graph starts from state 0, where all neighbours have zero trust. All three examples use $b=1$ and $p=1$.
+
+| Figure | Neighbours $n$ | Trust levels $k$ | Reinforcement $a$ | Reachable transient states | Recurrent states |
+|---|---:|---:|---:|---:|---:|
+| 2a | 5 | 5 | 3 | 3 | 21 |
+| 2b | 10 | 10 | 1 | 1 | 45 |
+| 2c | 20 | 4 | 1 | 1 | 5 |
+
+### Figure 2a. Three transient macrostates
+
+![States 0, 1 and 2 in red, leading to 21 recurrent macrostates](FIGURES/State_network_graph_n5_k5_a3_p1.webp)
+
+The first selection moves the chain from state 0 to state 1. Selecting the same neighbour again takes the chain directly to recurrent state 3 with probability $1/5$. Selecting a different neighbour takes it to transient state 2 with probability $4/5$.
+
+### Figure 2b. A recurrent class of 45 macrostates
+
+![State 0 leads to a network of 45 recurrent macrostates](FIGURES/State_network_graph_n10_k10_a1_p1.webp)
+
+The chain enters the recurrent class after one step. State 0 is the only transient macrostate reachable from the all-zero initial condition.
+
+### Figure 2c. One-step transition probabilities
+
+![Red state 0 leads to blue state 1 with probability one. Five recurrent states and their transition probabilities are shown.](FIGURES/State_network_graph_n20_k4_a1_p1.png)
+
+From state 0, $(20,0,0,0)$, the first selection always produces state 1, $(19,1,0,0)$. Selecting the same neighbour again raises its trust to level 2, giving state 2 with probability $1/20$. Selecting any other neighbour leaves the macrostate unchanged with probability $19/20$, even though the identity of the neighbour at level 1 changes.
+
+## Repository structure
+
+```text
+.
+├── FIGURES/
+├── markov_chain_examples/data/examples/
+├── data/markov_chain_results/    # Created when the scripts run
+├── ABMCM.py
+├── build_markov_chains.py
+├── generate_transient_states.py
+├── trust_statistics.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## Contents
+
+| Path | Description |
+|---|---|
+| `ABMCM.py` | Implements the trust update rules and several methods for constructing the transition matrix, including enumeration of ordered draws, selection counts and interactions grouped by trust level. |
+| `build_markov_chains.py` | Builds the recurrent chain, computes its stationary distribution and saves the matrix, probability vector and corresponding macrostates. |
+| `generate_transient_states.py` | Starts from zero trust and uses the saved recurrent macrostates to identify and save reachable transient macrostates. |
+| `trust_statistics.py` | Computes trust statistics and stationary state entropy, and counts distinct rows in a recurrent-state file. |
+| [FIGURES/](FIGURES/) | Trust dynamics, numerical results and heatmaps. |
+| `requirements.txt` | Python packages required to run the model. |
+| [markov_chain_examples/data/examples/](markov_chain_examples/data/examples/) | Contains selected results that can be analysed without rebuilding the chains. |
+| `data/markov_chain_results/` | Default output directory for newly generated results. |
+
 ## Installation
 
 The four Python modules require NumPy and SciPy. From the repository root, install them in your Python environment.
 
 ```bash
-python -m pip install numpy scipy
+python -m pip install -r requirements.txt
 ```
 
 ## Numerical examples
@@ -68,6 +109,8 @@ The example selection covers 18 parameter combinations with $n=10$ and $b=1$. Ea
 | 4 | 1, 2, 3 | 1, 2 |
 | 7 | 1, 3, 6 | 1, 2 |
 | 10 | 1, 5, 9 | 1, 2 |
+
+The repository includes transient-state files for $k=4$ and $k=7$. For $k=10$, only the recurrent macrostates, transition matrices and stationary vectors are included.
 
 ### File formats
 
@@ -99,7 +142,7 @@ from trust_statistics import (
     count_recurrent_macrostates,
 )
 
-folder = Path("data/examples")
+folder = Path("markov_chain_examples/data/examples")
 n, k, a, b, p = 10, 4, 2, 1, 2
 tag = f"{n}_{k}_{a}_{b}_{p}"
 
@@ -142,38 +185,40 @@ The builder uses `make_transition_matrix_fast_memory()`, which stores probabilit
 
 ## Statistical quantities
 
-For a macrostate $C$, let $c_r$ be the number of neighbours
-at trust level $r$. The total trust is defined as
+For macrostate $C$, total trust is $T(C)=\sum_{r=0}^{k-1}r c_r$. The mean and standard deviation describe how **total trust** varies across macrostates under the stationary distribution. Neither quantity is divided by $n$.
 
 $$
-T(C)=\sum_{r=0}^{k-1} r c_r.
+\langle T\rangle = \sum_C \pi(C)T(C), \qquad
+\sigma_T = \sqrt{\sum_C \pi(C)\bigl(T(C)-\langle T\rangle\bigr)^2}.
 $$
 
-The stationary mean of total trust is
+Stationary state entropy uses natural logarithms and is measured in nats.
 
 $$
-\langle T\rangle=\sum_C \pi(C)T(C).
+H=-\sum_{C\, :\, \pi(C)>0}\pi(C)\ln\pi(C).
 $$
 
-The standard deviation of total trust is
+Normalised entropy is $H/\ln M$ for $M>1$ and zero for $M=1$. Here $M$ is the full length of the recurrent-state probability vector, including any entries stored as zero.
 
-$$
-\sigma_T=\sqrt{\sum_C \pi(C)(T(C)-\langle T\rangle)^2}.
-$$
+## Selected numerical results
 
-The stationary state entropy is calculated using the natural
-logarithm and is expressed in nats.
+### Normalised stationary state entropy
 
-$$
-H=-\sum_{C:\,\pi(C)>0}\pi(C)\ln\pi(C).
-$$
+[![Normalised stationary entropy versus neighbourhood size for four combinations of reinforcement and selection count](FIGURES/entropy_k11.png)](FIGURES/entropy_k11.pdf)
 
-The normalised stationary state entropy is defined as
+**Figure 3. Normalised stationary state entropy for $k=11$.** The markers indicate the largest value observed on each curve for $3 \leq n \leq 50$. For $a=1$ and $p=1$, entropy decreases throughout the plotted range, so the largest observed value occurs at the first point, $n=3$.
 
-$$
-H_{\mathrm{norm}}=\frac{H}{\ln M},
-$$
+| Reinforcement $a$ | Selections $p$ | Neighbourhood size at the observed maximum | Normalised entropy (rounded) |
+|---:|---:|---:|---:|
+| 1 | 1 | 3 | 0.63 |
+| 1 | 2 | 4 | 0.88 |
+| 10 | 1 | 8 | 0.87 |
+| 10 | 2 | 16 | 0.80 |
 
-where $M$ is the number of recurrent macrostates.
-For $M=1$, the normalised entropy is defined as zero.
+### Stationary state entropy and total trust
 
+[![Unnormalised entropy decreases, mean total trust approaches 12 and its standard deviation decreases as the neighbourhood grows](FIGURES/panel_k4_a3_p2.png)](FIGURES/panel_k4_a3_p2.pdf)
+
+**Figure 4. Stationary statistics for $k=4$, $a=3$, $b=1$ and $p=2$.** As $n$ increases from $10$ to $10^7$, unnormalised entropy falls from about 2.08 to 0.000023 nats (left). Mean total trust increases from 10.0246 towards 12, while its standard deviation falls from 1.4175 to 0.0019 (right). Both panels use logarithmic axes.
+
+The [FIGURES directory](FIGURES/) also contains [total trust statistics for 11 trust levels](FIGURES/trust_panel_k11.pdf) and heatmaps of macrostate counts, trust statistics and normalised entropy. The figures cover a wider range of parameters than the 18 examples included in the repository. The full collection of transition matrices is omitted because of
