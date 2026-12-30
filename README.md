@@ -235,7 +235,7 @@ recurrent macrostates are equally probable.
 
 ### Normalised and unnormalised stationary state entropy
 
-![Stationary state entropy](FIGURES/Entropy%20normalised_unnormalised.png)
+![Stationary state entropy](FIGURES/entropy%20k_4_a2_p3.webp)
 
 **Figure 3. Normalised and unnormalised stationary state entropy
 for $k=4$, $a=2$, $b=1$ and $p=3$.**
