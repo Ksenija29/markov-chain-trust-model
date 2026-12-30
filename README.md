@@ -220,45 +220,18 @@ Normalised entropy is $H/\ln M$ for $M>1$ and zero for $M=1$. Here $M$ is the fu
 
 ## Selected numerical results
 
-### Normalised stationary state entropy
-
-[![Normalised stationary entropy versus neighbourhood size for four combinations of reinforcement and selection count](FIGURES/entropy_k11.png)](FIGURES/entropy_k11.pdf)
-
-**Figure 3. Normalised stationary state entropy for $k=11$.** The markers indicate the largest value observed on each curve for $3 \leq n \leq 50$. For $a=1$ and $p=1$, entropy decreases throughout the plotted range, so the largest observed value occurs at the first point, $n=3$.
-
-| Reinforcement $a$ | Selections $p$ | Neighbourhood size at the observed maximum | Normalised entropy (rounded) |
-|---:|---:|---:|---:|
-| 1 | 1 | 3 | 0.63 |
-| 1 | 2 | 4 | 0.88 |
-| 10 | 1 | 8 | 0.87 |
-| 10 | 2 | 16 | 0.80 |
-
 ### Stationary state entropy and total trust
 
-[![Stationary statistics](FIGURES/panel_k4_a3_p2.png)](FIGURES/panel_k4_a3_p2.pdf)
+[![Stationary statistics](FIGURES/panel_k7_a3_p3.png)](FIGURES/panel_k7_a3_p3.pdf)
 
-**Figure 4. Stationary statistics for $k=4$, $a=3$, $b=1$
-and $p=2$.**
+**Figure 4. Stationary statistics for $k=7$, $a=3$, $b=1$
+and $p=3$.**
 
 As $n$ increases from $10$ to $10^7$, unnormalised stationary
-state entropy decreases from approximately 2.08 to 0.000023
+state entropy decreases from approximately 6.91 to 0.000224
 nats (left).
 
-Mean total trust increases from 10.0246 towards 12, while its
-standard deviation decreases from 1.4175 to 0.0019 (right).
+Mean total trust decreases from 30.7487 towards 18, while its
+standard deviation decreases from 3.1054 to 0.0069 (right).
 Both panels use logarithmic axes.
 
-### Mean total trust and its standard deviation
-
-[![Mean total trust and its standard deviation](FIGURES/trust_panel_k11.png)](FIGURES/trust_panel_k11.pdf)
-
-**Figure 5. Mean total trust and its standard deviation for $k=11$.**
-
-The left panel shows the dependence of mean total trust and its
-standard deviation on neighbourhood size for $a=5$ and $p=1$.
-As $n$ increases from $10$ to $10^7$, mean total trust approaches
-15, while its standard deviation decreases towards zero.
-
-The right panel compares mean total trust for $a=1,5,10$ and
-$p=1,2$. Shaded regions represent one standard deviation above
-and below the mean.
