@@ -313,9 +313,16 @@ distribution.
 
 #### Normalised stationary state entropy
 
-<p align="center">
-  <img src="FIGURES/Normalised_state_entropy/entropy_a2_p2.png" width="55%">
-</p>
+<table align="center" width="50%">
+  <tr>
+    <th align="center">Normalised stationary state entropy</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="FIGURES/Normalised_state_entropy/entropy_a2_p2_cropped.png" width="420" alt="Normalised stationary state entropy">
+    </td>
+  </tr>
+</table>
 
 **Figure 8. Normalised stationary state entropy.**
 
