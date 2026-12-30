@@ -288,3 +288,53 @@ standard deviation decreases towards zero.
 
 The horizontal axis is logarithmic.
 
+### Heatmaps
+
+The following heatmaps illustrate the dependence of the number
+of recurrent and transient macrostates, mean total trust,
+standard deviation of total trust and normalised stationary
+state entropy on neighbourhood size $n$ and the number of
+trust levels $k$.
+
+The parameters $a=2$, $b=1$ and $p=2$ are fixed throughout.
+
+#### Number of recurrent and transient macrostates
+
+| Recurrent macrostates | Transient macrostates |
+|:---:|:---:|
+| ![Recurrent macrostates](FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png) | ![Transient macrostates](FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png) |
+
+**Figure 6. Number of recurrent and transient macrostates.**
+
+The left panel shows the number of macrostates belonging to
+the recurrent class. The right panel shows the number of
+transient macrostates reachable from the initial configuration
+in which all neighbours have zero trust.
+
+#### Mean total trust and its standard deviation
+
+| Mean total trust | Standard deviation of total trust |
+|:---:|:---:|
+| ![Mean total trust](FIGURES/Average%20trust/average_trust_a2_p2.png) | ![Trust standard deviation](FIGURES/Trust_standard_deviation/Trust_standard_deviation_a2_p2.png) |
+
+**Figure 7. Stationary mean and standard deviation of total trust.**
+
+The left panel shows the expected value of total trust, while
+the right panel shows its standard deviation under the stationary
+distribution.
+
+#### Normalised stationary state entropy
+
+<p align="center">
+  <img src="FIGURES/Normalised_state_entropy/entropy_a2_p2.png" width="55%">
+</p>
+
+**Figure 8. Normalised stationary state entropy.**
+
+Each cell represents the normalised stationary state entropy
+$\widehat{H}_n$ for the corresponding combination of neighbourhood
+size $n$ and number of trust levels $k$.
+
+Additional heatmaps for other parameter combinations are
+available in the [FIGURES directory](FIGURES/).
+
