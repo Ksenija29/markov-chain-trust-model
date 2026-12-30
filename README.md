@@ -210,7 +210,21 @@ $$
 H=-\sum_{C\, :\, \pi(C)>0}\pi(C)\ln\pi(C).
 $$
 
-Normalised entropy is $H/\ln M$ for $M>1$ and zero for $M=1$. Here $M$ is the full length of the recurrent-state probability vector, including any entries stored as zero.
+The normalised stationary state entropy is defined as
+
+$$
+\widehat{H} =
+\begin{cases}
+\dfrac{H}{\ln M}, & M > 1, \\
+0, & M = 1,
+\end{cases}
+$$
+
+where $M$ is the number of recurrent macrostates.
+
+The normalised entropy takes values between 0 and 1.
+For $M>1$, it reaches its maximum value of 1 when all
+recurrent macrostates are equally probable.
 
 ## Selected numerical results
 
