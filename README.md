@@ -41,9 +41,8 @@ Each vertex represents a macrostate. The number inside the vertex identifies tha
 
 | Figure | Neighbours $n$ | Trust levels $k$ | Reinforcement $a$ | Reachable transient states | Recurrent states |
 |---|---:|---:|---:|---:|---:|
-| 2a | 5 | 5 | 3 | 3 | 21 |
-| 2b | 10 | 10 | 1 | 1 | 45 |
-| 2c | 20 | 4 | 1 | 1 | 5 |
+| 2a | 10 | 10 | 1 | 1 | 45 |
+| 2b | 20 | 4 | 1 | 1 | 5 |
 
 ### Figure 2a. A recurrent class of 45 macrostates
 
