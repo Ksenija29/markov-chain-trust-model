@@ -45,19 +45,13 @@ Each vertex represents a macrostate. The number inside the vertex identifies tha
 | 2b | 10 | 10 | 1 | 1 | 45 |
 | 2c | 20 | 4 | 1 | 1 | 5 |
 
-### Figure 2a. Three transient macrostates
-
-![States 0, 1 and 2 in red, leading to 21 recurrent macrostates](FIGURES/State_network_graph_n5_k5_a3_p1.webp)
-
-The first selection moves the chain from state 0 to state 1. Selecting the same neighbour again takes the chain directly to recurrent state 3 with probability $1/5$. Selecting a different neighbour takes it to transient state 2 with probability $4/5$.
-
-### Figure 2b. A recurrent class of 45 macrostates
+### Figure 2a. A recurrent class of 45 macrostates
 
 ![State 0 leads to a network of 45 recurrent macrostates](FIGURES/State_network_graph_n10_k10_a1_p1.webp)
 
 The chain enters the recurrent class after one step. State 0 is the only transient macrostate reachable from the all-zero initial condition.
 
-### Figure 2c. One-step transition probabilities
+### Figure 2b. One-step transition probabilities
 
 ![Red state 0 leads to blue state 1 with probability one. Five recurrent states and their transition probabilities are shown.](FIGURES/State_network_graph_n20_k4_a1_p1.png)
 
