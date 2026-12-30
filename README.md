@@ -249,7 +249,7 @@ Both panels use logarithmic axes.
 
 ### Normalised and unnormalised stationary state entropy
 
-![Stationary state entropy](FIGURES/Entropy%20normalised_unnormalised.webp)
+![Stationary state entropy](FIGURES/Entropy%20normalised_unnormalised.png)
 
 **Figure 3. Normalised and unnormalised stationary state entropy
 for $k=4$, $a=2$, $b=1$ and $p=3$.**
@@ -283,7 +283,7 @@ Both panels use logarithmic axes.
 
 ### Mean total trust and its standard deviation
 
-![Mean total trust and standard deviation](FIGURES/avg_trust_k7_a136.webp)
+![Mean total trust and standard deviation](FIGURES/avg_trust_k7_a136.png)
 
 **Figure 5. Stationary mean and standard deviation of total trust
 for $k=7$ and $b=1$.**
