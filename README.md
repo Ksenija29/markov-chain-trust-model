@@ -248,9 +248,20 @@ beyond these points.
 
 #### Number of recurrent and transient macrostates
 
-| Number of recurrent macrostates | Number of transient macrostates |
-|:---:|:---:|
-| ![Recurrent macrostates](FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png) | ![Transient macrostates](FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png) |
+<table>
+  <tr>
+    <th width="50%">Number of recurrent macrostates</th>
+    <th width="50%">Number of transient macrostates</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png" width="100%">
+    </td>
+  </tr>
+</table>
 
 **Figure 6. Number of recurrent and transient macrostates.**
 
@@ -258,7 +269,6 @@ The left panel shows the number of macrostates belonging to
 the recurrent class. The right panel shows the number of
 transient macrostates reachable from the initial configuration
 in which all neighbours have zero trust.
-
 ### Mean total trust and its standard deviation
 
 ![Mean total trust and standard deviation](FIGURES/avg_trust_k7_a136.png)
