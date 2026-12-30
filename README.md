@@ -213,17 +213,18 @@ $$
 The normalised stationary state entropy is defined as
 
 $$
-\widehat{H} =
+\widehat{H}_n =
 \begin{cases}
-\dfrac{H}{\ln M}, & M > 1, \\
-0, & M = 1,
+\dfrac{H_n}{\ln |\mathcal{R}_n|}, & |\mathcal{R}_n| > 1, \\
+0, & |\mathcal{R}_n| = 1,
 \end{cases}
 $$
 
-where $M$ is the number of recurrent macrostates.
+where $\mathcal{R}_n$ denotes the set of recurrent macrostates
+and $|\mathcal{R}_n|$ its cardinality.
 
-The normalised entropy takes values between 0 and 1.
-For $M>1$, it reaches its maximum value of 1 when all
+The normalised stationary state entropy takes values between 0 and 1.
+For $|\mathcal{R}_n|>1$, it reaches its maximum value of 1 when all
 recurrent macrostates are equally probable.
 
 ## Selected numerical results
