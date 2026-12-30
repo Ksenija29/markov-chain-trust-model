@@ -246,29 +246,6 @@ entropy and the maximum observed value of the unnormalised entropy.
 Both quantities decrease with increasing neighbourhood size
 beyond these points.
 
-#### Number of recurrent and transient macrostates
-
-<table>
-  <tr>
-    <th width="50%">Number of recurrent macrostates</th>
-    <th width="50%">Number of transient macrostates</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png" width="100%">
-    </td>
-  </tr>
-</table>
-
-**Figure 6. Number of recurrent and transient macrostates.**
-
-The left panel shows the number of macrostates belonging to
-the recurrent class. The right panel shows the number of
-transient macrostates reachable from the initial configuration
-in which all neighbours have zero trust.
 ### Mean total trust and its standard deviation
 
 ![Mean total trust and standard deviation](FIGURES/avg_trust_k7_a136.png)
@@ -294,22 +271,22 @@ standard deviation decreases towards zero.
 
 The horizontal axis is logarithmic.
 
-### Heatmaps
-
-The following heatmaps illustrate the dependence of the number
-of recurrent and transient macrostates, mean total trust,
-standard deviation of total trust and normalised stationary
-state entropy on neighbourhood size $n$ and the number of
-trust levels $k$.
-
-The parameters $a=2$, $b=1$ and $p=2$ are fixed throughout.
-
 #### Number of recurrent and transient macrostates
 
-<p align="center">
-  <img src="FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png" width="49%" alt="Recurrent macrostates">
-  <img src="FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png" width="49%" alt="Transient macrostates">
-</p>
+<table>
+  <tr>
+    <th width="50%">Number of recurrent macrostates</th>
+    <th width="50%">Number of transient macrostates</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png" width="100%">
+    </td>
+  </tr>
+</table>
 
 **Figure 6. Number of recurrent and transient macrostates.**
 
