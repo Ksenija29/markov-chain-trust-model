@@ -304,6 +304,7 @@ The parameters $a=2$, $b=1$ and $p=2$ are fixed throughout.
   <img src="FIGURES/Number%20of%20recurrent%20states/recurrent_2_2.png" width="49%" alt="Recurrent macrostates">
   <img src="FIGURES/Number_of_transient_states/Number_of_transient_states_a2_p2.png" width="49%" alt="Transient macrostates">
 </p>
+
 **Figure 6. Number of recurrent and transient macrostates.**
 
 The left panel shows the number of macrostates belonging to
