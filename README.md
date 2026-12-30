@@ -128,7 +128,11 @@ scripts.
 
 The five numbers in each filename follow the order `n_k_a_b_p`. For example, `10_4_2_1_2` means $n=10$, $k=4$, $a=2$, $b=1$ and $p=2$.
 
-Let $M$ be the number of recurrent macrostates and $L$ the number of transient macrostates reachable from zero trust.
+Let $\mathcal{R}_n$ denote the set of recurrent macrostates.
+For simplicity, we use $M=|\mathcal{R}_n|$ to denote the number
+of recurrent macrostates and $L$ to denote the number of transient
+macrostates reachable from the initial configuration in which
+all neighbours have zero trust.
 
 | Filename | Shape | Contents |
 |---|---|---|
