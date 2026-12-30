@@ -319,7 +319,7 @@ distribution.
   </tr>
   <tr>
     <td align="center">
-      <img src="FIGURES/Normalised_state_entropy/entropy_a2_p2_cropped.png" width="420" alt="Normalised stationary state entropy">
+      <img src="FIGURES/Normalised_state_entropy/entropy_a2_p2.png" width="420" alt="Normalised stationary state entropy">
     </td>
   </tr>
 </table>
