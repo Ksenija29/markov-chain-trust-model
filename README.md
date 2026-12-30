@@ -244,3 +244,65 @@ Mean total trust decreases from 30.7487 towards 18, while its
 standard deviation decreases from 3.1054 to 0.0069 (right).
 Both panels use logarithmic axes.
 
+
+## Selected numerical results
+
+### Normalised and unnormalised stationary state entropy
+
+![Stationary state entropy](FIGURES/Entropy%20normalised_unnormalised.webp)
+
+**Figure 3. Normalised and unnormalised stationary state entropy
+for $k=4$, $a=2$, $b=1$ and $p=3$.**
+
+The left panel shows the normalised stationary state entropy
+$\widehat{H}_n$, while the right panel shows the unnormalised
+stationary state entropy $H_n$ as a function of neighbourhood
+size $n$.
+
+The highlighted points indicate a local maximum of the normalised
+entropy and the maximum observed value of the unnormalised entropy.
+Both quantities decrease with increasing neighbourhood size
+beyond these points.
+
+### Stationary state entropy and total trust
+
+[![Stationary state entropy and total trust](FIGURES/panel_k7_a3_p3.png)](FIGURES/panel_k7_a3_p3.pdf)
+
+**Figure 4. Stationary statistics for $k=7$, $a=3$, $b=1$ and $p=3$.**
+
+The left panel shows the dependence of unnormalised stationary
+state entropy on neighbourhood size. As $n$ increases from $10$
+to $10^7$, stationary state entropy decreases from approximately
+6.91 to 0.000224 nats.
+
+The right panel shows the mean and standard deviation of total
+trust. Mean total trust decreases from 30.7487 towards 18,
+while its standard deviation decreases from 3.1054 to 0.0069.
+
+Both panels use logarithmic axes.
+
+### Mean total trust and its standard deviation
+
+![Mean total trust and standard deviation](FIGURES/avg_trust_k7_a136.webp)
+
+**Figure 5. Stationary mean and standard deviation of total trust
+for $k=7$ and $b=1$.**
+
+The dependence of mean total trust on neighbourhood size $n$ is
+shown for nine combinations of the reinforcement parameter
+$a \in \{1,3,6\}$ and the number of interactions per iteration
+$p \in \{1,2,3\}$.
+
+Blue, red and green curves correspond to $p=1$, $p=2$ and $p=3$,
+respectively. Solid, dashed and dotted lines correspond to
+$a=1$, $a=3$ and $a=6$, respectively.
+
+The shaded regions represent one standard deviation above and
+below the stationary mean total trust.
+
+As neighbourhood size increases, mean total trust approaches
+a limiting value determined by the model parameters, while its
+standard deviation decreases towards zero.
+
+The horizontal axis is logarithmic.
+
