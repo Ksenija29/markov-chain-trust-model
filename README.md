@@ -249,6 +249,23 @@ entropy and the maximum observed value of the unnormalised entropy.
 Both quantities decrease with increasing neighbourhood size
 beyond these points.
 
+### Stationary state entropy and total trust
+
+[![Stationary state entropy and total trust](FIGURES/panel_k7_a3_p3.png)](FIGURES/panel_k7_a3_p3.pdf)
+
+**Figure 4. Stationary statistics for $k=7$, $a=3$, $b=1$ and $p=3$.**
+
+The left panel shows the dependence of unnormalised stationary
+state entropy on neighbourhood size. As $n$ increases from $10$
+to $10^7$, stationary state entropy decreases from approximately
+6.91 to 0.000224 nats.
+
+The right panel shows the mean and standard deviation of total
+trust. Mean total trust decreases from 30.7487 towards 18,
+while its standard deviation decreases from 3.1054 to 0.0069.
+
+Both panels use logarithmic axes.
+
 ### Mean total trust and its standard deviation
 
 ![Mean total trust and standard deviation](FIGURES/avg_trust_k7_a136.png)
