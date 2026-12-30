@@ -229,24 +229,6 @@ recurrent macrostates are equally probable.
 
 ## Selected numerical results
 
-### Stationary state entropy and total trust
-
-[![Stationary statistics](FIGURES/panel_k7_a3_p3.png)](FIGURES/panel_k7_a3_p3.pdf)
-
-**Figure 4. Stationary statistics for $k=7$, $a=3$, $b=1$
-and $p=3$.**
-
-As $n$ increases from $10$ to $10^7$, unnormalised stationary
-state entropy decreases from approximately 6.91 to 0.000224
-nats (left).
-
-Mean total trust decreases from 30.7487 towards 18, while its
-standard deviation decreases from 3.1054 to 0.0069 (right).
-Both panels use logarithmic axes.
-
-
-## Selected numerical results
-
 ### Normalised and unnormalised stationary state entropy
 
 ![Stationary state entropy](FIGURES/Entropy%20normalised_unnormalised.png)
